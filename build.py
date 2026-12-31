@@ -17,7 +17,7 @@ from posts import POSTS
 PREVIEW = "preview" in sys.argv
 OUT = ROOT / ("preview" if PREVIEW else "dist")
 
-SITE = "https://greencardhealth.com"      # final domain, no trailing slash
+SITE = "https://www.greencardhealth.com"      # final domain, no trailing slash
 BASE = os.environ.get("BASE", "").rstrip("/")  # review address only
 NAME = "Green Card Health"
 EMAIL = "info@nycdocs.com"

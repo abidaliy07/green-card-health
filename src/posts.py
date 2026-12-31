@@ -15,6 +15,7 @@ dict(slug="what-happens-at-the-exam", date="2026-12-31",
 <p>The first visit is mostly paperwork and lab work. We check your ID, take your vitals, and go through Part 1 of Form I-693, which is your name, address and other basic details. We also look over your vaccine records.</p>
 <p>Then we draw your blood. Which tests you need depends on your age:</p>
 <table><tr><th scope="row">Tuberculosis blood test</th><td>2 and older</td></tr><tr><th scope="row">Syphilis blood test</th><td>18 to 44</td></tr><tr><th scope="row">Gonorrhea urine test</th><td>18 to 24</td></tr></table>
+<p>We don’t draw blood from children under 15. If your child is 2 to 14, their pediatrician needs to do the TB blood test first, and you bring us the result.</p>
 <p>You don’t need to fast. If you’re between 18 and 24, try not to use the bathroom right before you come in.</p>
 <h2>The second visit</h2>
 <p>Lab results usually take 5 to 7 business days. Once they’re in, you come back and see the doctor.</p>
@@ -66,10 +67,11 @@ dict(slug="filing-form-i-693", date="2026-12-31",
 dict(slug="what-to-bring", date="2026-12-31",
  title="What to bring to your exam",
  desc="The documents worth finding before you leave the house, including what children need and what to do about records that aren’t in English.",
- body='''<p>You can walk in with only your ID and we’ll get started. But a little digging the night before can save you a shot you didn’t need or a third trip.</p>
+ body='''<p>Adults can walk in with only an ID and we’ll get started. But a little digging the night before can save you a shot you didn’t need or a third trip.</p>
 <h2>Photo ID</h2>
 <p>A valid passport is best. A driver’s license or another government photo ID works too. Bring the actual document, since a photo on your phone won’t do.</p>
 <p>Children 14 and under can use a birth certificate, with an English translation if it needs one.</p>
+<p>If your child is 2 to 14, bring their TB blood test result as well. We don’t draw blood from children under 15, so their pediatrician has to do that test before you come in.</p>
 <h2>Vaccine records</h2>
 <p>Bring everything, even if it’s old, incomplete or in another language. A yellow card from the airport, a school form, a page from a baby book. Any line with a date on it might be one less shot later.</p>
 <h2>Form I-693</h2>
@@ -87,7 +89,7 @@ dict(slug="positive-tb-test", date="2026-12-31",
  desc="A positive blood test doesn’t mean you’re sick, and most of the time it doesn’t stop your green card.",
  body='''<p>The important part first: a positive tuberculosis blood test usually doesn’t mean you have tuberculosis, and by itself it doesn’t stop your green card.</p>
 <h2>What the test finds</h2>
-<p>Everyone aged 2 and older has a blood test called an IGRA. It shows whether your immune system has met the tuberculosis germ at some point in your life. In much of the world that’s common. Often the body has walled the germ off, you feel fine, and you can’t give it to anyone. Doctors call that latent TB.</p>
+<p>Everyone aged 2 and older has a blood test called an IGRA. For children under 15, their pediatrician does it and you bring us the result. It shows whether your immune system has met the tuberculosis germ at some point in your life. In much of the world that’s common. Often the body has walled the germ off, you feel fine, and you can’t give it to anyone. Doctors call that latent TB.</p>
 <p>The older vaccine many of us had as babies, BCG, can cause a false alarm on the skin test. It doesn’t affect the blood test, which is one reason the blood test is used now.</p>
 <h2>The chest X-ray</h2>
 <p>After a positive result you’ll need a chest X-ray. If it shows no sign of active disease and you have no symptoms, the doctor records latent TB on your form and can sign it. He also has to report it to the health department. That’s routine and it isn’t a mark against you.</p>

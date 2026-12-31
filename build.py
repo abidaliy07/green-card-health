@@ -57,6 +57,20 @@ LANGS = [("en", "en", "English", "You don’t need an appointment. The exam is $
  ("bn", "bn", "বাংলা", "অ্যাপয়েন্টমেন্ট লাগবে না, সরাসরি চলে আসুন। ল্যাব টেস্টসহ পরীক্ষার খরচ ৫৫০ ডলার। ফর্ম সাধারণত ৫ থেকে ৭ কর্মদিবসের মধ্যে তৈরি হয়ে যায়।"),
  ("hi", "hi", "हिन्दी", "अपॉइंटमेंट की ज़रूरत नहीं, सीधे आ जाइए। लैब टेस्ट समेत जाँच की फ़ीस 550 डॉलर है। फ़ॉर्म आमतौर पर 5 से 7 कामकाजी दिनों में तैयार हो जाता है।")]
 
+# Addresses from the previous website, sent on to the matching new page.
+MOVED = {
+ "services": "/", "services/immigration-physical-exam-bronx-new-york": "/", "services/the-N-648-medical-certificate-for-disability": "/",
+ "pricing": "/#fee", "about-us": "/#doctor", "contact-us": "/#contact", "immigration-form": "/#bring", "instructions": "/blog/what-to-bring/",
+ "hours": "/#offices", "languages": "/#languages", "faqs-about-the-i-693-examination-at-our-office": "/#questions", "privacy-policy": "/", "terms-condition": "/",
+ "blogs": "/blog/",
+ "blogs/role-of-medical-history-in-immigration-physicals-in-bronx": "/blog/what-happens-at-the-exam/",
+ "blogs/required-vaccinations-for-your-immigration-medical-exam-in-the-bronx": "/blog/vaccines-for-green-card/",
+ "blogs/role-of-a-civil-surgeon-in-the-immigration-process-in-bronx": "/blog/what-is-a-civil-surgeon/",
+ "blogs/how-to-prepare-for-immigration-medical-exam-in-bronx": "/blog/what-to-bring/",
+ "blogs/what-are-the-things-that-can-make-you-fail-immigration-physical-exam-in-bronx": "/blog/positive-tb-test/",
+ "blogs/essential-steps-to-stay-healthy-for-dot-physical": "/blog/", "blogs/a-complete-guide-dot-physical-exam": "/blog/", "blogs/key_benefits_to_having_a_primary_care_physician": "/blog/",
+}
+
 e = html.escape
 def url(p):
     if PREVIEW: return {"home": "index.html"}.get(p, p.replace("/", "-") + ".html")
@@ -194,6 +208,9 @@ if __name__ == "__main__":
         f.parent.mkdir(parents=True, exist_ok=True); f.write_text(h)
     shutil.copytree(ROOT / "static", OUT, dirs_exist_ok=True, ignore=shutil.ignore_patterns("img"))
     if not PREVIEW:
+        for old, new in MOVED.items():
+            f = OUT / (old + ".html"); f.parent.mkdir(parents=True, exist_ok=True)
+            f.write_text(f'<!DOCTYPE html><html lang="en-US"><head><meta charset="utf-8"><title>{NAME}</title><meta name="viewport" content="width=device-width"><meta http-equiv="refresh" content="0;url={new}"><link rel="canonical" href="{SITE}{new.split("#")[0]}"></head><body><p><a href="{new}">This page has moved. Continue to {NAME}.</a></p></body></html>')
         (OUT / "404.html").write_text(missing()); (OUT / "icon.svg").write_text(icon_svg())
         day = max(p["date"] for p in POSTS)
         (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{full(p)}</loc><lastmod>{day}</lastmod></url>\n" for p in pages) + "</urlset>\n")

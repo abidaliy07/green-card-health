@@ -1,0 +1,275 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "python3.12 build.py || python3 build.py",
+  "outputDirectory": "dist",
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/services{/}?",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/services/immigration-physical-exam-bronx-new-york{/}?",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/services/the-N-648-medical-certificate-for-disability{/}?",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/pricing{/}?",
+      "destination": "/#fee",
+      "permanent": true
+    },
+    {
+      "source": "/about-us{/}?",
+      "destination": "/#doctor",
+      "permanent": true
+    },
+    {
+      "source": "/contact-us{/}?",
+      "destination": "/#contact",
+      "permanent": true
+    },
+    {
+      "source": "/immigration-form{/}?",
+      "destination": "/#bring",
+      "permanent": true
+    },
+    {
+      "source": "/instructions{/}?",
+      "destination": "/blog/what-to-bring/",
+      "permanent": true
+    },
+    {
+      "source": "/hours{/}?",
+      "destination": "/#offices",
+      "permanent": true
+    },
+    {
+      "source": "/languages{/}?",
+      "destination": "/#languages",
+      "permanent": true
+    },
+    {
+      "source": "/faqs-about-the-i-693-examination-at-our-office{/}?",
+      "destination": "/#questions",
+      "permanent": true
+    },
+    {
+      "source": "/privacy-policy{/}?",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/terms-condition{/}?",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blogs{/}?",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/role-of-medical-history-in-immigration-physicals-in-bronx{/}?",
+      "destination": "/blog/what-happens-at-the-exam/",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/required-vaccinations-for-your-immigration-medical-exam-in-the-bronx{/}?",
+      "destination": "/blog/vaccines-for-green-card/",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/role-of-a-civil-surgeon-in-the-immigration-process-in-bronx{/}?",
+      "destination": "/blog/what-is-a-civil-surgeon/",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/how-to-prepare-for-immigration-medical-exam-in-bronx{/}?",
+      "destination": "/blog/what-to-bring/",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/what-are-the-things-that-can-make-you-fail-immigration-physical-exam-in-bronx{/}?",
+      "destination": "/blog/positive-tb-test/",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/essential-steps-to-stay-healthy-for-dot-physical{/}?",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/a-complete-guide-dot-physical-exam{/}?",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/key_benefits_to_having_a_primary_care_physician{/}?",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/services.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/services/immigration-physical-exam-bronx-new-york.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/services/the-N-648-medical-certificate-for-disability.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/pricing.html",
+      "destination": "/#fee",
+      "permanent": true
+    },
+    {
+      "source": "/about-us.html",
+      "destination": "/#doctor",
+      "permanent": true
+    },
+    {
+      "source": "/contact-us.html",
+      "destination": "/#contact",
+      "permanent": true
+    },
+    {
+      "source": "/immigration-form.html",
+      "destination": "/#bring",
+      "permanent": true
+    },
+    {
+      "source": "/instructions.html",
+      "destination": "/blog/what-to-bring/",
+      "permanent": true
+    },
+    {
+      "source": "/hours.html",
+      "destination": "/#offices",
+      "permanent": true
+    },
+    {
+      "source": "/languages.html",
+      "destination": "/#languages",
+      "permanent": true
+    },
+    {
+      "source": "/faqs-about-the-i-693-examination-at-our-office.html",
+      "destination": "/#questions",
+      "permanent": true
+    },
+    {
+      "source": "/privacy-policy.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/terms-condition.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blogs.html",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/role-of-medical-history-in-immigration-physicals-in-bronx.html",
+      "destination": "/blog/what-happens-at-the-exam/",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/required-vaccinations-for-your-immigration-medical-exam-in-the-bronx.html",
+      "destination": "/blog/vaccines-for-green-card/",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/role-of-a-civil-surgeon-in-the-immigration-process-in-bronx.html",
+      "destination": "/blog/what-is-a-civil-surgeon/",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/how-to-prepare-for-immigration-medical-exam-in-bronx.html",
+      "destination": "/blog/what-to-bring/",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/what-are-the-things-that-can-make-you-fail-immigration-physical-exam-in-bronx.html",
+      "destination": "/blog/positive-tb-test/",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/essential-steps-to-stay-healthy-for-dot-physical.html",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/a-complete-guide-dot-physical-exam.html",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/key_benefits_to_having_a_primary_care_physician.html",
+      "destination": "/blog/",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=31536000"
+        }
+      ]
+    },
+    {
+      "source": "/geist.woff2",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/garamond.woff2",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    }
+  ]
+}
